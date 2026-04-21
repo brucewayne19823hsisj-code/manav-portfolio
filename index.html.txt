@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manav Singh | Web Developer</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #f9fafb;
+  color: #111;
+  line-height: 1.6;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  background: white;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  z-index: 1000;
+}
+
+header a {
+  text-decoration: none;
+  margin-left: 20px;
+  color: #333;
+  font-weight: 500;
+}
+
+.hero {
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.btn {
+  padding: 12px 20px;
+  margin: 5px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #0056b3;
+}
+
+.section {
+  padding: 60px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  transition: 0.3s;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.about {
+  text-align: center;
+  max-width: 700px;
+  margin: auto;
+}
+
+.contact {
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+  color: white;
+  margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h3>Manav Singh</h3>
+  <div>
+    <a href="#projects">Projects</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+</header>
+
+<section class="hero">
+  <h1>I build fast, conversion-focused websites for small businesses.</h1>
+  <p>Helping businesses grow online with modern, responsive websites.</p>
+  <a href="#projects" class="btn">View My Work</a>
+  <a href="#contact" class="btn">Contact Me</a>
+</section>
+
+<section id="projects" class="section">
+  <h2 style="text-align:center; margin-bottom:30px;">My Projects</h2>
+
+  <div class="projects">
+    
+    <div class="card">
+      <h3>Sony Dental Hospital</h3>
+      <p>Designed and developed a modern, responsive website for a dental clinic to improve online presence and patient engagement.</p>
+      <a href="https://sonydentalhospital.netlify.app/" target="_blank" class="btn">Live Demo</a>
+    </div>
+
+    <div class="card">
+      <h3>Elite Fitness Gym</h3>
+      <p>Built a high-conversion fitness website with clean UI to attract new members and showcase services.</p>
+      <a href="https://elitefitness645.netlify.app/" target="_blank" class="btn">Live Demo</a>
+    </div>
+
+    <div class="card">
+      <h3>Apex Dental Centre</h3>
+      <p>Created a professional dental clinic website focused on trust, clarity, and lead generation.</p>
+      <a href="https://apexdentlecentre.netlify.app/" target="_blank" class="btn">Live Demo</a>
+    </div>
+
+  </div>
+</section>
+
+<section id="about" class="section">
+  <div class="about">
+    <h2>About Me</h2>
+    <p>
+      I’m a web developer focused on building fast, responsive, and user-friendly websites that help businesses grow and attract more customers.
+    </p>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <div class="contact">
+    <h2>Contact Me</h2>
+    <p>Let’s build something great together.</p>
+    
+    <p><strong>Phone:</strong> 8287138515</p>
+    
+    <a href="https://wa.me/918287138515" class="btn">Chat on WhatsApp</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Manav Singh | Web Developer</p>
+</footer>
+
+<script>
+// Smooth scroll
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function(e) {
+    e.preventDefault();
+    document.querySelector(this.getAttribute('href')).scrollIntoView({
+      behavior: 'smooth'
+    });
+  });
+});
+</script>
+
+</body>
+</html>
